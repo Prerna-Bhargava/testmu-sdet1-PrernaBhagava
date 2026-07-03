@@ -6,7 +6,7 @@ This log records every AI tool used, why it was used, and what output was kept v
 
 Used to generate project structure and CI skeleton. Kept the directory layout and pom.xml structure. Reviewed and corrected Maven dependencies.
 
-## Claude (This Agent) - Prompt Engineering & Implementation
+## Claude - Prompt Engineering & Implementation
 
 - Drafted prompts for SauceDemo and Swagger Petstore testing
 - Built Java Selenium test suite targeting SauceDemo login/dashboard flows

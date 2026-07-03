@@ -11,11 +11,20 @@ import okhttp3.Response;
 import java.io.IOException;
 
 public class OpenAiClient {
-    private static final String OPENAI_API_KEY = System.getenv("OPENAI_API_KEY");
+    private static final String OPENAI_API_KEY;
     private static final String OPENAI_URL = "https://api.openai.com/v1/chat/completions";
     private static final OkHttpClient client = new OkHttpClient();
     private static final ObjectMapper mapper = new ObjectMapper();
     private static final MediaType JSON = MediaType.parse("application/json; charset=utf-8");
+
+    static {
+        EnvLoader.load();
+        String key = System.getProperty("OPENAI_API_KEY");
+        if (key == null || key.isBlank()) {
+            key = System.getenv("OPENAI_API_KEY");
+        }
+        OPENAI_API_KEY = key;
+    }
 
     public static boolean isConfigured() {
         return OPENAI_API_KEY != null && !OPENAI_API_KEY.isBlank();
