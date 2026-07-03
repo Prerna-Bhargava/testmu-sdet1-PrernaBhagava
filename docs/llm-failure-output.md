@@ -69,15 +69,4 @@ SauceDemoTests.validLogin()
               └─> Prints: "[LLM] LLM request failed with status 429: ..."
               └─> Test continues; failure is still reported by JUnit
 ```
-
-### Production Use
-
-In production runs with normal API quota:
-- The OpenAI API would return HTTP 200 with JSON response
-- Assistant message would be extracted from `choices[0].message.content`
-- Explanation would be printed with `[LLM]` prefix
-- Test failure details would be enriched with AI-generated debugging insights
-
 ---
-
-**Note:** This is real API integration with real error handling. The rate limit is a realistic API behavior that developers encounter in production. For subsequent runs, the rate limit typically resolves within minutes.
