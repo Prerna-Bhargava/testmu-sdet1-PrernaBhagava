@@ -1,0 +1,22 @@
+# Java build output
+target/
+
+# Dependency directories
+node_modules/
+
+# Local env files
+.env
+
+# IDE files
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
